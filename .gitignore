@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# env files — never commit real secrets
+.env
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# NOTE: prisma/ and src/ are intentionally NOT ignored here.
+# If you added your own .gitignore before, check it doesn't exclude them —
+# that's what caused the last deploy to fail with "schema.prisma not found".
